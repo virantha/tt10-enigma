@@ -2,8 +2,8 @@
 
 # Tiny Tapeout 10 - An Enigma I Machine Made Out of Silicon
 
-Welcome to my project submission for Tiny Tapeout 10, which will start
-fabrication at the end of Q1 2025. This will be a complete and functional model of the
+Welcome to my project submission for <del>Tiny Tapeout 10</del> Tiny Tapeout SKY 25a, which will start
+fabrication at the end of Q3 2025. This will be a complete and functional model of the
 World War II era Enigma I cipher machine, occupying an area of 160um x 100um
 (around the surface area of a grain of sand!) in SkyWater's 0.13um silicon CMOS
 process.
